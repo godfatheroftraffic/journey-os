@@ -1,0 +1,665 @@
+[
+ {
+  "id": "E07",
+  "label": "First contact -> apply",
+  "stage": "1 Discover/apply",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 5.7,
+  "leverage": 7.6,
+  "a": {
+   "wd": 8,
+   "sl": 8,
+   "an": 7,
+   "ml": 7,
+   "lg": 7,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ {
+  "id": "M40",
+  "label": "Silent applicant re-engage",
+  "stage": "1 Discover/apply",
+  "verdict": "VOICE",
+  "voice_fit": 7.0,
+  "leverage": 7.2,
+  "a": {
+   "wd": 9,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 5,
+   "pf": 9,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E08",
+  "label": "Application received",
+  "stage": "1 Discover/apply",
+  "verdict": "TEXT",
+  "voice_fit": 4.3,
+  "leverage": 5.8,
+  "a": {
+   "wd": 6,
+   "sl": 6,
+   "an": 6,
+   "ml": 5,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  }
+ },
+ {
+  "id": "M18",
+  "label": "Approved, not bought (T-5)",
+  "stage": "2 Approved",
+  "verdict": "VOICE",
+  "voice_fit": 7.0,
+  "leverage": 9.6,
+  "a": {
+   "wd": 10,
+   "sl": 10,
+   "an": 8,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M17",
+  "label": "Approved: seat held / expiry",
+  "stage": "2 Approved",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 5.7,
+  "leverage": 9.2,
+  "a": {
+   "wd": 9,
+   "sl": 10,
+   "an": 8,
+   "ml": 9,
+   "lg": 7,
+   "pf": 7,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E01",
+  "label": "VIP approved -> what next",
+  "stage": "2 Approved",
+  "verdict": "VOICE",
+  "voice_fit": 7.3,
+  "leverage": 8.8,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 9,
+   "ml": 7,
+   "lg": 5,
+   "pf": 8,
+   "bf": 9
+  }
+ },
+ {
+  "id": "E09",
+  "label": "Unsure which option to buy",
+  "stage": "2 Approved",
+  "verdict": "VOICE",
+  "voice_fit": 6.7,
+  "leverage": 8.6,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 6,
+   "ml": 9,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M19",
+  "label": "Checkout abandoned",
+  "stage": "3 Choose/buy",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 5.7,
+  "leverage": 8.6,
+  "a": {
+   "wd": 9,
+   "sl": 9,
+   "an": 6,
+   "ml": 10,
+   "lg": 7,
+   "pf": 8,
+   "bf": 7
+  }
+ },
+ {
+  "id": "E02",
+  "label": "Choose your AI week",
+  "stage": "3 Choose/buy",
+  "verdict": "VOICE",
+  "voice_fit": 6.7,
+  "leverage": 8.2,
+  "a": {
+   "wd": 9,
+   "sl": 8,
+   "an": 8,
+   "ml": 8,
+   "lg": 6,
+   "pf": 9,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E05",
+  "label": "Friday or Install Day",
+  "stage": "3 Choose/buy",
+  "verdict": "VOICE",
+  "voice_fit": 6.3,
+  "leverage": 7.8,
+  "a": {
+   "wd": 9,
+   "sl": 7,
+   "an": 7,
+   "ml": 9,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E06",
+  "label": "Can't come to Medellin",
+  "stage": "3 Choose/buy",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 6.0,
+  "leverage": 7.2,
+  "a": {
+   "wd": 9,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 7,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ {
+  "id": "M20",
+  "label": "Payment failed / link expired",
+  "stage": "3 Choose/buy",
+  "verdict": "TEXT",
+  "voice_fit": 4.3,
+  "leverage": 6.8,
+  "a": {
+   "wd": 7,
+   "sl": 7,
+   "an": 4,
+   "ml": 9,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  }
+ },
+ {
+  "id": "M21",
+  "label": "Install deposit -> balance",
+  "stage": "3 Choose/buy",
+  "verdict": "TEXT",
+  "voice_fit": 2.3,
+  "leverage": 6.4,
+  "a": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 9,
+   "lg": 10,
+   "pf": 6,
+   "bf": 5
+  }
+ },
+ {
+  "id": "E10",
+  "label": "Purchase confirmed",
+  "stage": "3 Choose/buy",
+  "verdict": "TEXT",
+  "voice_fit": 3.7,
+  "leverage": 5.8,
+  "a": {
+   "wd": 7,
+   "sl": 5,
+   "an": 6,
+   "ml": 6,
+   "lg": 9,
+   "pf": 7,
+   "bf": 6
+  }
+ },
+ {
+  "id": "E11",
+  "label": "Invite the right friend",
+  "stage": "3 Choose/buy",
+  "verdict": "TEXT",
+  "voice_fit": 4.3,
+  "leverage": 5.6,
+  "a": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 5,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  }
+ },
+ {
+  "id": "M25",
+  "label": "T-1 tomorrow, reply YES",
+  "stage": "4 Anticipation",
+  "verdict": "VOICE",
+  "voice_fit": 6.3,
+  "leverage": 8.8,
+  "a": {
+   "wd": 9,
+   "sl": 10,
+   "an": 9,
+   "ml": 6,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ {
+  "id": "M22",
+  "label": "T-7 one problem to bring",
+  "stage": "4 Anticipation",
+  "verdict": "VOICE",
+  "voice_fit": 8.0,
+  "leverage": 8.6,
+  "a": {
+   "wd": 10,
+   "sl": 8,
+   "an": 10,
+   "ml": 7,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  }
+ },
+ {
+  "id": "M23",
+  "label": "T-4 who you'll meet",
+  "stage": "4 Anticipation",
+  "verdict": "VOICE",
+  "voice_fit": 8.0,
+  "leverage": 8.6,
+  "a": {
+   "wd": 10,
+   "sl": 8,
+   "an": 10,
+   "ml": 7,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  }
+ },
+ {
+  "id": "M26",
+  "label": "Day-of doors (4h out)",
+  "stage": "4 Anticipation",
+  "verdict": "VOICE",
+  "voice_fit": 5.0,
+  "leverage": 8.4,
+  "a": {
+   "wd": 9,
+   "sl": 10,
+   "an": 8,
+   "ml": 5,
+   "lg": 6,
+   "pf": 6,
+   "bf": 6
+  }
+ },
+ {
+  "id": "M28",
+  "label": "Livestream T-30 min",
+  "stage": "4 Anticipation",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 4.0,
+  "leverage": 7.4,
+  "a": {
+   "wd": 7,
+   "sl": 9,
+   "an": 7,
+   "ml": 5,
+   "lg": 8,
+   "pf": 8,
+   "bf": 5
+  }
+ },
+ {
+  "id": "E12",
+  "label": "Install Day preparation",
+  "stage": "4 Anticipation",
+  "verdict": "TEXT",
+  "voice_fit": 3.0,
+  "leverage": 7.0,
+  "a": {
+   "wd": 7,
+   "sl": 8,
+   "an": 6,
+   "ml": 6,
+   "lg": 10,
+   "pf": 6,
+   "bf": 6
+  }
+ },
+ {
+  "id": "M24",
+  "label": "T-2 logistics + what to bring",
+  "stage": "4 Anticipation",
+  "verdict": "TEXT",
+  "voice_fit": 1.7,
+  "leverage": 7.0,
+  "a": {
+   "wd": 5,
+   "sl": 9,
+   "an": 7,
+   "ml": 5,
+   "lg": 10,
+   "pf": 5,
+   "bf": 5
+  }
+ },
+ {
+  "id": "E13",
+  "label": "Arrival instructions",
+  "stage": "4 Anticipation",
+  "verdict": "TEXT",
+  "voice_fit": -0.7,
+  "leverage": 5.8,
+  "a": {
+   "wd": 2,
+   "sl": 9,
+   "an": 5,
+   "ml": 4,
+   "lg": 10,
+   "pf": 2,
+   "bf": 4
+  }
+ },
+ {
+  "id": "M30",
+  "label": "Friday -> Install Day bridge",
+  "stage": "5 Event days",
+  "verdict": "VOICE",
+  "voice_fit": 7.0,
+  "leverage": 9.2,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 8,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M29",
+  "label": "Thu night -> Friday bridge",
+  "stage": "5 Event days",
+  "verdict": "VOICE",
+  "voice_fit": 7.3,
+  "leverage": 9.0,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 9,
+   "ml": 8,
+   "lg": 5,
+   "pf": 9,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E04",
+  "label": "Friday / podcast day story",
+  "stage": "5 Event days",
+  "verdict": "VOICE",
+  "voice_fit": 7.7,
+  "leverage": 7.2,
+  "a": {
+   "wd": 10,
+   "sl": 6,
+   "an": 8,
+   "ml": 6,
+   "lg": 4,
+   "pf": 9,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M32",
+  "label": "Thanks + Saturday bridge",
+  "stage": "6 After",
+  "verdict": "VOICE",
+  "voice_fit": 7.7,
+  "leverage": 9.0,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 8,
+   "ml": 9,
+   "lg": 5,
+   "pf": 9,
+   "bf": 9
+  }
+ },
+ {
+  "id": "M34",
+  "label": "Membership invitation post-event",
+  "stage": "6 After",
+  "verdict": "VOICE",
+  "voice_fit": 7.0,
+  "leverage": 9.0,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 7,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M31",
+  "label": "No-show recovery",
+  "stage": "6 After",
+  "verdict": "VOICE",
+  "voice_fit": 6.7,
+  "leverage": 8.2,
+  "a": {
+   "wd": 10,
+   "sl": 8,
+   "an": 7,
+   "ml": 8,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "E14",
+  "label": "Thank you -> now do something",
+  "stage": "6 After",
+  "verdict": "VOICE",
+  "voice_fit": 7.7,
+  "leverage": 7.4,
+  "a": {
+   "wd": 10,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 5,
+   "pf": 9,
+   "bf": 9
+  }
+ },
+ {
+  "id": "M39",
+  "label": "Referral ask (member benefit)",
+  "stage": "6 After",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 6.0,
+  "leverage": 7.2,
+  "a": {
+   "wd": 8,
+   "sl": 7,
+   "an": 6,
+   "ml": 8,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ {
+  "id": "M33",
+  "label": "Recordings access + one action",
+  "stage": "6 After",
+  "verdict": "TEXT",
+  "voice_fit": 4.3,
+  "leverage": 7.0,
+  "a": {
+   "wd": 7,
+   "sl": 7,
+   "an": 6,
+   "ml": 8,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  }
+ },
+ {
+  "id": "E15",
+  "label": "Recordings -> take action",
+  "stage": "6 After",
+  "verdict": "TEXT",
+  "voice_fit": 4.0,
+  "leverage": 6.0,
+  "a": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 7,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  }
+ },
+ {
+  "id": "E16",
+  "label": "Honest feedback",
+  "stage": "6 After",
+  "verdict": "VOICE",
+  "voice_fit": 6.7,
+  "leverage": 5.6,
+  "a": {
+   "wd": 10,
+   "sl": 5,
+   "an": 4,
+   "ml": 4,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M38",
+  "label": "Cancel-save / win-back",
+  "stage": "7 Member",
+  "verdict": "VOICE",
+  "voice_fit": 7.3,
+  "leverage": 8.6,
+  "a": {
+   "wd": 10,
+   "sl": 9,
+   "an": 6,
+   "ml": 9,
+   "lg": 4,
+   "pf": 8,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M37",
+  "label": "Renewal reminder / progress",
+  "stage": "7 Member",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 6.0,
+  "leverage": 7.8,
+  "a": {
+   "wd": 8,
+   "sl": 8,
+   "an": 6,
+   "ml": 9,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ {
+  "id": "M35",
+  "label": "Member welcome (first 24h)",
+  "stage": "7 Member",
+  "verdict": "VOICE",
+  "voice_fit": 7.0,
+  "leverage": 7.6,
+  "a": {
+   "wd": 10,
+   "sl": 8,
+   "an": 6,
+   "ml": 6,
+   "lg": 6,
+   "pf": 9,
+   "bf": 8
+  }
+ },
+ {
+  "id": "M36",
+  "label": "Member week-1 check-in",
+  "stage": "7 Member",
+  "verdict": "VOICE",
+  "voice_fit": 8.0,
+  "leverage": 7.0,
+  "a": {
+   "wd": 10,
+   "sl": 7,
+   "an": 5,
+   "ml": 6,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  }
+ },
+ {
+  "id": "E03",
+  "label": "Members area start here",
+  "stage": "7 Member",
+  "verdict": "VOICE+TEXT",
+  "voice_fit": 4.7,
+  "leverage": 5.6,
+  "a": {
+   "wd": 7,
+   "sl": 5,
+   "an": 5,
+   "ml": 6,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  }
+ }
+]

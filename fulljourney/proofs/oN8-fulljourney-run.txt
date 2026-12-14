@@ -1,0 +1,8 @@
+customers=393 raw_events=2773 canonical=2577
+by outcome: {'activation_completed': 393, 'cancel_requested': 50, 'cancel_saved': 18, 'dunning_recovered': 76, 'next_offer_accepted': 18, 'reactivated': 5, 'renewal_due': 704, 'renewal_failed': 198, 'renewal_succeeded': 1017, 'reorder': 41, 'subscription_cancelled': 57}
+skipped enrich-only: {'dunning_retry_failed': 76, 'payment_method_updated': 54, 'refund_issued': 30}
+skipped derived (precondition unmet): {'continuity_kept': 36}
+graph: {'valid': True, 'nodes': 261, 'edges': 373, 'edge_kinds': {'progressed_to': 209, 'contributed': 159, 'reactivated_from': 5}, 'loops_allowed': ['reactivated_from'], 'acyclic_projection': 'ok', 'tenant_isolated': True, 'person_level_attributes': 0}
+ltv totals: {'customers': 393, 'cohorts': 26, 'revenue_realized_usd': 51678.0, 'mean_projected_ltv_12mo_usd': 360.72}
+quality labels: {'churn_prone': 1, 'marginal': 1, 'premium': 6, 'solid': 2, 'unranked': 16}
+events digest: ee5a2a23a0be624c

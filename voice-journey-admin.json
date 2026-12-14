@@ -1,0 +1,800 @@
+{
+ "schema": "aihub.voice-journey.v1",
+ "generated_at": "2026-11-08T11:11:13Z",
+ "source": "journeyos/voice-journey-board.json (39 candidates x 20 modeled seats)",
+ "panel_note": "Scores are one AI applying 20 named journey-marketing lenses. Not human endorsements, not conversion-tested.",
+ "event": {
+  "name": "AI Week Medellin",
+  "thu": "2026-11-12",
+  "fri": "2026-11-13",
+  "sat": "2026-11-14"
+ },
+ "rules": [
+  "Voice = 20-45s, one idea, name in first 3s, no prices, no private address, no link spoken.",
+  "Every VOICE+TEXT note ships with a text version carrying the link/checklist.",
+  "TEXT ONLY where detail, address, receipt or payment link is the payload.",
+  "Approval, payment and attendance claims must be true at send time; consent before public use of feedback."
+ ],
+ "items": [
+  {
+   "id": "E07",
+   "label": "First contact -> apply",
+   "stage": "1 Discover/apply",
+   "verdict": "VOICE+TEXT",
+   "send_when": "On inbound first contact, before the application link",
+   "voice_fit": 5.7,
+   "leverage": 7.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E08",
+   "label": "Application received",
+   "stage": "1 Discover/apply",
+   "verdict": "TEXT",
+   "send_when": "Immediately on submit (auto)",
+   "voice_fit": 4.3,
+   "leverage": 5.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M40",
+   "label": "Silent applicant re-engage",
+   "stage": "1 Discover/apply",
+   "verdict": "VOICE",
+   "send_when": "T+48h after application if no purchase and no reply",
+   "voice_fit": 7.0,
+   "leverage": 7.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E01",
+   "label": "VIP approved -> what next",
+   "stage": "2 Approved",
+   "verdict": "VOICE",
+   "send_when": "Within 1h of approval",
+   "voice_fit": 7.3,
+   "leverage": 8.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E09",
+   "label": "Unsure which option to buy",
+   "stage": "2 Approved",
+   "verdict": "VOICE",
+   "send_when": "T+72h after approval if no purchase",
+   "voice_fit": 6.7,
+   "leverage": 8.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M17",
+   "label": "Approved: seat held / expiry",
+   "stage": "2 Approved",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T+24h after approval if no purchase",
+   "voice_fit": 5.7,
+   "leverage": 9.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M18",
+   "label": "Approved, not bought (T-5)",
+   "stage": "2 Approved",
+   "verdict": "VOICE",
+   "send_when": "T-5 before event, approved + unpaid only",
+   "voice_fit": 7.0,
+   "leverage": 9.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E02",
+   "label": "Choose your AI week",
+   "stage": "3 Choose/buy",
+   "verdict": "VOICE",
+   "send_when": "T+1h after E01, approved only",
+   "voice_fit": 6.7,
+   "leverage": 8.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E05",
+   "label": "Friday or Install Day",
+   "stage": "3 Choose/buy",
+   "verdict": "VOICE",
+   "send_when": "T-6, buyers + approved",
+   "voice_fit": 6.3,
+   "leverage": 7.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E06",
+   "label": "Can't come to Medellin",
+   "stage": "3 Choose/buy",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T-6, non-Medellin segment only",
+   "voice_fit": 6.0,
+   "leverage": 7.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E10",
+   "label": "Purchase confirmed",
+   "stage": "3 Choose/buy",
+   "verdict": "TEXT",
+   "send_when": "Immediately on paid (auto)",
+   "voice_fit": 3.7,
+   "leverage": 5.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E11",
+   "label": "Invite the right friend",
+   "stage": "3 Choose/buy",
+   "verdict": "TEXT",
+   "send_when": "T-5, paid + approved",
+   "voice_fit": 4.3,
+   "leverage": 5.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M19",
+   "label": "Checkout abandoned",
+   "stage": "3 Choose/buy",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T+2h after checkout abandoned",
+   "voice_fit": 5.7,
+   "leverage": 8.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M20",
+   "label": "Payment failed / link expired",
+   "stage": "3 Choose/buy",
+   "verdict": "TEXT",
+   "send_when": "Immediately on failed/expired payment",
+   "voice_fit": 4.3,
+   "leverage": 6.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M21",
+   "label": "Install deposit -> balance",
+   "stage": "3 Choose/buy",
+   "verdict": "TEXT",
+   "send_when": "Immediately on Install Day deposit received",
+   "voice_fit": 2.3,
+   "leverage": 6.4,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E12",
+   "label": "Install Day preparation",
+   "stage": "4 Anticipation",
+   "verdict": "TEXT",
+   "send_when": "T-2, Install Day buyers only",
+   "voice_fit": 3.0,
+   "leverage": 7.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E13",
+   "label": "Arrival instructions",
+   "stage": "4 Anticipation",
+   "verdict": "TEXT",
+   "send_when": "T-1, all attendees (TEXT ONLY)",
+   "voice_fit": -0.7,
+   "leverage": 5.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M22",
+   "label": "T-7 one problem to bring",
+   "stage": "4 Anticipation",
+   "verdict": "VOICE",
+   "send_when": "T-7",
+   "voice_fit": 8.0,
+   "leverage": 8.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M23",
+   "label": "T-4 who you'll meet",
+   "stage": "4 Anticipation",
+   "verdict": "VOICE",
+   "send_when": "T-4",
+   "voice_fit": 8.0,
+   "leverage": 8.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M24",
+   "label": "T-2 logistics + what to bring",
+   "stage": "4 Anticipation",
+   "verdict": "TEXT",
+   "send_when": "T-2",
+   "voice_fit": 1.7,
+   "leverage": 7.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M25",
+   "label": "T-1 tomorrow, reply YES",
+   "stage": "4 Anticipation",
+   "verdict": "VOICE",
+   "send_when": "T-1, 10:00 COT",
+   "voice_fit": 6.3,
+   "leverage": 8.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M26",
+   "label": "Day-of doors (4h out)",
+   "stage": "4 Anticipation",
+   "verdict": "VOICE",
+   "send_when": "Event day, 14:00 COT",
+   "voice_fit": 5.0,
+   "leverage": 8.4,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M28",
+   "label": "Livestream T-30 min",
+   "stage": "4 Anticipation",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T-30min before livestream",
+   "voice_fit": 4.0,
+   "leverage": 7.4,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E04",
+   "label": "Friday / podcast day story",
+   "stage": "5 Event days",
+   "verdict": "VOICE",
+   "send_when": "T-3",
+   "voice_fit": 7.7,
+   "leverage": 7.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M29",
+   "label": "Thu night -> Friday bridge",
+   "stage": "5 Event days",
+   "verdict": "VOICE",
+   "send_when": "Thu 23:00 COT, in-room + remote",
+   "voice_fit": 7.3,
+   "leverage": 9.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M30",
+   "label": "Friday -> Install Day bridge",
+   "stage": "5 Event days",
+   "verdict": "VOICE",
+   "send_when": "Fri 12:00 COT, in-room",
+   "voice_fit": 7.0,
+   "leverage": 9.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E14",
+   "label": "Thank you -> now do something",
+   "stage": "6 After",
+   "verdict": "VOICE",
+   "send_when": "Event night +20h",
+   "voice_fit": 7.7,
+   "leverage": 7.4,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E15",
+   "label": "Recordings -> take action",
+   "stage": "6 After",
+   "verdict": "TEXT",
+   "send_when": "When recordings are live",
+   "voice_fit": 4.0,
+   "leverage": 6.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E16",
+   "label": "Honest feedback",
+   "stage": "6 After",
+   "verdict": "VOICE",
+   "send_when": "T+48h after event",
+   "voice_fit": 6.7,
+   "leverage": 5.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M31",
+   "label": "No-show recovery",
+   "stage": "6 After",
+   "verdict": "VOICE",
+   "send_when": "Event night +3h, no-show only",
+   "voice_fit": 6.7,
+   "leverage": 8.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M32",
+   "label": "Thanks + Saturday bridge",
+   "stage": "6 After",
+   "verdict": "VOICE",
+   "send_when": "Event night +12h (next morning)",
+   "voice_fit": 7.7,
+   "leverage": 9.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M33",
+   "label": "Recordings access + one action",
+   "stage": "6 After",
+   "verdict": "TEXT",
+   "send_when": "Recording access day, buyers",
+   "voice_fit": 4.3,
+   "leverage": 7.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M34",
+   "label": "Membership invitation post-event",
+   "stage": "6 After",
+   "verdict": "VOICE",
+   "send_when": "T+72h after event, attendees without membership",
+   "voice_fit": 7.0,
+   "leverage": 9.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M39",
+   "label": "Referral ask (member benefit)",
+   "stage": "6 After",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T+14d, members with 2+ sessions attended",
+   "voice_fit": 6.0,
+   "leverage": 7.2,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "E03",
+   "label": "Members area start here",
+   "stage": "7 Member",
+   "verdict": "VOICE+TEXT",
+   "send_when": "Members day 1",
+   "voice_fit": 4.7,
+   "leverage": 5.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M35",
+   "label": "Member welcome (first 24h)",
+   "stage": "7 Member",
+   "verdict": "VOICE",
+   "send_when": "Within 24h of membership start",
+   "voice_fit": 7.0,
+   "leverage": 7.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M36",
+   "label": "Member week-1 check-in",
+   "stage": "7 Member",
+   "verdict": "VOICE",
+   "send_when": "Members day 7",
+   "voice_fit": 8.0,
+   "leverage": 7.0,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M37",
+   "label": "Renewal reminder / progress",
+   "stage": "7 Member",
+   "verdict": "VOICE+TEXT",
+   "send_when": "T-3 before weekly renewal",
+   "voice_fit": 6.0,
+   "leverage": 7.8,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  },
+  {
+   "id": "M38",
+   "label": "Cancel-save / win-back",
+   "stage": "7 Member",
+   "verdict": "VOICE",
+   "send_when": "Within 1h of cancel intent / failed renewal",
+   "voice_fit": 7.3,
+   "leverage": 8.6,
+   "status": "not_recorded",
+   "langs": [
+    "en",
+    "es"
+   ],
+   "owner": "Carlos",
+   "track": {
+    "sent": "touch_sent",
+    "replied": "touch_replied",
+    "join_key": "touch_id"
+   }
+  }
+ ]
+}

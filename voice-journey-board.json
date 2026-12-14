@@ -1,0 +1,606 @@
+{
+ "attributes": [
+  "wd",
+  "sl",
+  "an",
+  "ml",
+  "lg",
+  "pf",
+  "bf"
+ ],
+ "candidates": {
+  "E01": {
+   "wd": 10,
+   "sl": 9,
+   "an": 9,
+   "ml": 7,
+   "lg": 5,
+   "pf": 8,
+   "bf": 9
+  },
+  "E02": {
+   "wd": 9,
+   "sl": 8,
+   "an": 8,
+   "ml": 8,
+   "lg": 6,
+   "pf": 9,
+   "bf": 8
+  },
+  "E03": {
+   "wd": 7,
+   "sl": 5,
+   "an": 5,
+   "ml": 6,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  },
+  "E04": {
+   "wd": 10,
+   "sl": 6,
+   "an": 8,
+   "ml": 6,
+   "lg": 4,
+   "pf": 9,
+   "bf": 8
+  },
+  "E05": {
+   "wd": 9,
+   "sl": 7,
+   "an": 7,
+   "ml": 9,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  },
+  "E06": {
+   "wd": 9,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 7,
+   "pf": 9,
+   "bf": 7
+  },
+  "E07": {
+   "wd": 8,
+   "sl": 8,
+   "an": 7,
+   "ml": 7,
+   "lg": 7,
+   "pf": 9,
+   "bf": 7
+  },
+  "E08": {
+   "wd": 6,
+   "sl": 6,
+   "an": 6,
+   "ml": 5,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  },
+  "E09": {
+   "wd": 10,
+   "sl": 9,
+   "an": 6,
+   "ml": 9,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  },
+  "E10": {
+   "wd": 7,
+   "sl": 5,
+   "an": 6,
+   "ml": 6,
+   "lg": 9,
+   "pf": 7,
+   "bf": 6
+  },
+  "E11": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 5,
+   "lg": 8,
+   "pf": 9,
+   "bf": 6
+  },
+  "E12": {
+   "wd": 7,
+   "sl": 8,
+   "an": 6,
+   "ml": 6,
+   "lg": 10,
+   "pf": 6,
+   "bf": 6
+  },
+  "E13": {
+   "wd": 2,
+   "sl": 9,
+   "an": 5,
+   "ml": 4,
+   "lg": 10,
+   "pf": 2,
+   "bf": 4
+  },
+  "E14": {
+   "wd": 10,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 5,
+   "pf": 9,
+   "bf": 9
+  },
+  "E15": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 7,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  },
+  "E16": {
+   "wd": 10,
+   "sl": 5,
+   "an": 4,
+   "ml": 4,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  },
+  "M17": {
+   "wd": 9,
+   "sl": 10,
+   "an": 8,
+   "ml": 9,
+   "lg": 7,
+   "pf": 7,
+   "bf": 8
+  },
+  "M18": {
+   "wd": 10,
+   "sl": 10,
+   "an": 8,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  },
+  "M19": {
+   "wd": 9,
+   "sl": 9,
+   "an": 6,
+   "ml": 10,
+   "lg": 7,
+   "pf": 8,
+   "bf": 7
+  },
+  "M20": {
+   "wd": 7,
+   "sl": 7,
+   "an": 4,
+   "ml": 9,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  },
+  "M21": {
+   "wd": 6,
+   "sl": 6,
+   "an": 5,
+   "ml": 9,
+   "lg": 10,
+   "pf": 6,
+   "bf": 5
+  },
+  "M40": {
+   "wd": 9,
+   "sl": 7,
+   "an": 6,
+   "ml": 7,
+   "lg": 5,
+   "pf": 9,
+   "bf": 8
+  },
+  "M22": {
+   "wd": 10,
+   "sl": 8,
+   "an": 10,
+   "ml": 7,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  },
+  "M23": {
+   "wd": 10,
+   "sl": 8,
+   "an": 10,
+   "ml": 7,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  },
+  "M24": {
+   "wd": 5,
+   "sl": 9,
+   "an": 7,
+   "ml": 5,
+   "lg": 10,
+   "pf": 5,
+   "bf": 5
+  },
+  "M25": {
+   "wd": 9,
+   "sl": 10,
+   "an": 9,
+   "ml": 6,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  },
+  "M26": {
+   "wd": 9,
+   "sl": 10,
+   "an": 8,
+   "ml": 5,
+   "lg": 6,
+   "pf": 6,
+   "bf": 6
+  },
+  "M28": {
+   "wd": 7,
+   "sl": 9,
+   "an": 7,
+   "ml": 5,
+   "lg": 8,
+   "pf": 8,
+   "bf": 5
+  },
+  "M29": {
+   "wd": 10,
+   "sl": 9,
+   "an": 9,
+   "ml": 8,
+   "lg": 5,
+   "pf": 9,
+   "bf": 8
+  },
+  "M30": {
+   "wd": 10,
+   "sl": 9,
+   "an": 8,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  },
+  "M31": {
+   "wd": 10,
+   "sl": 8,
+   "an": 7,
+   "ml": 8,
+   "lg": 6,
+   "pf": 8,
+   "bf": 8
+  },
+  "M32": {
+   "wd": 10,
+   "sl": 9,
+   "an": 8,
+   "ml": 9,
+   "lg": 5,
+   "pf": 9,
+   "bf": 9
+  },
+  "M33": {
+   "wd": 7,
+   "sl": 7,
+   "an": 6,
+   "ml": 8,
+   "lg": 9,
+   "pf": 9,
+   "bf": 6
+  },
+  "M34": {
+   "wd": 10,
+   "sl": 9,
+   "an": 7,
+   "ml": 10,
+   "lg": 5,
+   "pf": 8,
+   "bf": 8
+  },
+  "M35": {
+   "wd": 10,
+   "sl": 8,
+   "an": 6,
+   "ml": 6,
+   "lg": 6,
+   "pf": 9,
+   "bf": 8
+  },
+  "M36": {
+   "wd": 10,
+   "sl": 7,
+   "an": 5,
+   "ml": 6,
+   "lg": 4,
+   "pf": 9,
+   "bf": 9
+  },
+  "M37": {
+   "wd": 8,
+   "sl": 8,
+   "an": 6,
+   "ml": 9,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  },
+  "M38": {
+   "wd": 10,
+   "sl": 9,
+   "an": 6,
+   "ml": 9,
+   "lg": 4,
+   "pf": 8,
+   "bf": 8
+  },
+  "M39": {
+   "wd": 8,
+   "sl": 7,
+   "an": 6,
+   "ml": 8,
+   "lg": 6,
+   "pf": 9,
+   "bf": 7
+  }
+ },
+ "seats": [
+  {
+   "name": "Jeff Walker - Product Launch Formula",
+   "weights": {
+    "wd": 3,
+    "an": 3,
+    "sl": 2,
+    "ml": 1.5,
+    "lg": 0.5,
+    "pf": 0.5,
+    "bf": 1
+   }
+  },
+  {
+   "name": "Dean Jackson - 9-word / show-rate",
+   "weights": {
+    "sl": 3,
+    "wd": 2,
+    "bf": 2.5,
+    "lg": 0.5,
+    "pf": 1,
+    "an": 1.5,
+    "ml": 1
+   }
+  },
+  {
+   "name": "Russell Brunson - hook / epiphany",
+   "weights": {
+    "wd": 3,
+    "an": 2.5,
+    "sl": 2,
+    "bf": 1.5,
+    "ml": 1,
+    "lg": 0.5,
+    "pf": 0.5
+   }
+  },
+  {
+   "name": "Frank Kern - behavioral dynamic",
+   "weights": {
+    "wd": 3,
+    "sl": 2.5,
+    "an": 2,
+    "pf": 1,
+    "bf": 1,
+    "ml": 1,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Dan Kennedy - direct response",
+   "weights": {
+    "sl": 3,
+    "ml": 2.5,
+    "wd": 2,
+    "bf": 1.5,
+    "lg": 1,
+    "pf": 1,
+    "an": 1
+   }
+  },
+  {
+   "name": "Jay Abraham - lifetime value ladder",
+   "weights": {
+    "ml": 3,
+    "sl": 2,
+    "an": 2,
+    "wd": 1.5,
+    "lg": 1,
+    "pf": 1,
+    "bf": 0.5
+   }
+  },
+  {
+   "name": "Alex Hormozi - offer / retention",
+   "weights": {
+    "ml": 3,
+    "sl": 2.5,
+    "wd": 1.5,
+    "bf": 1.5,
+    "pf": 1,
+    "an": 1,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Eugene Schwartz - awareness stages",
+   "weights": {
+    "wd": 3,
+    "an": 2,
+    "bf": 2,
+    "sl": 1.5,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Gary Halbert - personal letter",
+   "weights": {
+    "wd": 3.5,
+    "bf": 1.5,
+    "sl": 2,
+    "an": 1,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Ben Settle - daily personality email",
+   "weights": {
+    "wd": 3,
+    "bf": 2,
+    "an": 1.5,
+    "sl": 1.5,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Andre Chaperon - soap opera sequence",
+   "weights": {
+    "an": 3,
+    "wd": 3,
+    "bf": 1.5,
+    "sl": 1.5,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Todd Brown - E5 big idea",
+   "weights": {
+    "an": 3,
+    "wd": 2,
+    "ml": 2,
+    "sl": 1.5,
+    "bf": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Stefan Georgi - RMBC short form",
+   "weights": {
+    "bf": 3,
+    "sl": 2.5,
+    "wd": 2,
+    "an": 1,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Chet Holmes - education-based",
+   "weights": {
+    "an": 2.5,
+    "sl": 2.5,
+    "wd": 2,
+    "ml": 1.5,
+    "bf": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Robert Cialdini - commitment/reciprocity",
+   "weights": {
+    "sl": 2.5,
+    "an": 2,
+    "wd": 2,
+    "pf": 1.5,
+    "bf": 1,
+    "ml": 1,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Blair Warren - one-sentence persuasion",
+   "weights": {
+    "wd": 3,
+    "an": 2.5,
+    "bf": 1.5,
+    "sl": 1.5,
+    "ml": 1,
+    "pf": 0.5,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Nir Eyal - habit / trigger design",
+   "weights": {
+    "sl": 3,
+    "ml": 1.5,
+    "wd": 1.5,
+    "bf": 1.5,
+    "an": 1,
+    "pf": 1,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Event show-rate operator (live events)",
+   "weights": {
+    "sl": 3.5,
+    "lg": 2,
+    "pf": 2,
+    "wd": 1.5,
+    "bf": 1.5,
+    "an": 1,
+    "ml": 1
+   }
+  },
+  {
+   "name": "WhatsApp voice-note operator (LatAm)",
+   "weights": {
+    "wd": 3.5,
+    "bf": 2.5,
+    "pf": 2,
+    "sl": 1.5,
+    "an": 1,
+    "ml": 1,
+    "lg": 0.5
+   }
+  },
+  {
+   "name": "Compliance / claims auditor",
+   "weights": {
+    "pf": 4,
+    "lg": 3,
+    "bf": 1,
+    "sl": 1.5,
+    "wd": 1,
+    "an": 1,
+    "ml": 0.5
+   }
+  }
+ ]
+}

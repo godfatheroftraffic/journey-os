@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-11-08T04:46:52.915Z",
+  "node": "v22.22.2",
+  "stream": "journeyos/fulljourney/proofs/oN8-outcome-events.jsonl",
+  "contract": "targetiq/schemas/TargetIQ_outcome-event.schema.json",
+  "events": 2577,
+  "verdicts": {
+    "ACCEPT": 2577,
+    "DROP": 0,
+    "REJECT": 0
+  },
+  "by_outcome": {
+    "activation_completed": {
+      "ACCEPT": 393,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "renewal_due": {
+      "ACCEPT": 704,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "renewal_succeeded": {
+      "ACCEPT": 1017,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "cancel_requested": {
+      "ACCEPT": 50,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "subscription_cancelled": {
+      "ACCEPT": 57,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "renewal_failed": {
+      "ACCEPT": 198,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "reorder": {
+      "ACCEPT": 41,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "dunning_recovered": {
+      "ACCEPT": 76,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "cancel_saved": {
+      "ACCEPT": 18,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "next_offer_accepted": {
+      "ACCEPT": 18,
+      "DROP": 0,
+      "REJECT": 0
+    },
+    "reactivated": {
+      "ACCEPT": 5,
+      "DROP": 0,
+      "REJECT": 0
+    }
+  },
+  "failures": [],
+  "result": "PASS"
+}

@@ -1,0 +1,253 @@
+{
+ "proof_id": "oN8-fulljourney-outcome-wiring-v1",
+ "site_id": "restore",
+ "fixture": "journeyos/fulljourney/fixtures/fulljourney_lifecycle.json",
+ "mode": "DARK",
+ "mode_note": "no destination enabled, no postback posted, no billing system called",
+ "canonical_vocabulary": [
+  "activation_completed",
+  "renewal_due",
+  "renewal_succeeded",
+  "renewal_failed",
+  "dunning_recovered",
+  "cancel_requested",
+  "cancel_saved",
+  "subscription_cancelled",
+  "reorder",
+  "next_offer_accepted",
+  "reactivated",
+  "purchase"
+ ],
+ "mapping": {
+  "enrollment_activated": {
+   "canonical": "activation_completed",
+   "class": "EMIT",
+   "note": "first fulfilment / onboarding step completed after a paid signup"
+  },
+  "pre_rebill_notice_sent": {
+   "canonical": "renewal_due",
+   "class": "DERIVED",
+   "note": "notice for cycle N means cycle N is now due; carries cycle_number"
+  },
+  "charge_succeeded": {
+   "canonical": "renewal_succeeded",
+   "class": "EMIT",
+   "note": "settled charge for cycle N; amount is the settled value"
+  },
+  "charge_declined": {
+   "canonical": "renewal_failed",
+   "class": "EMIT",
+   "note": "decline carries a normalized reason_code (card_declined, insufficient_funds, ...)"
+  },
+  "dunning_retry_succeeded": {
+   "canonical": "dunning_recovered",
+   "class": "EMIT",
+   "note": "a previously failed cycle settled inside the retry window"
+  },
+  "dunning_retry_failed": {
+   "canonical": null,
+   "class": "ENRICH_ONLY",
+   "note": "no canonical event for an intermediate failed retry \u2014 the cycle is already renewal_failed"
+  },
+  "cancel_intent_started": {
+   "canonical": "cancel_requested",
+   "class": "EMIT",
+   "note": "customer opened the cancel flow; not yet a cancellation"
+  },
+  "cancel_flow_saved": {
+   "canonical": "cancel_saved",
+   "class": "EMIT",
+   "note": "accepted a save offer inside the flow"
+  },
+  "cancellation_confirmed": {
+   "canonical": "subscription_cancelled",
+   "class": "EMIT",
+   "note": "terminal state for that subscription"
+  },
+  "continuity_kept": {
+   "canonical": "renewal_succeeded",
+   "class": "DERIVED",
+   "note": "cycle observed as kept; emit only when a settled charge backs it \u2014 a running subscription alone is not revenue"
+  },
+  "reorder_placed": {
+   "canonical": "reorder",
+   "class": "EMIT",
+   "note": "repeat purchase of the same offer outside the subscription cadence"
+  },
+  "next_offer_accepted": {
+   "canonical": "next_offer_accepted",
+   "class": "EMIT",
+   "note": "upsell / next-step offer accepted at or after checkout"
+  },
+  "winback_reactivated": {
+   "canonical": "reactivated",
+   "class": "EMIT",
+   "note": "previously cancelled customer restarted a subscription"
+  },
+  "refund_issued": {
+   "canonical": null,
+   "class": "ENRICH_ONLY",
+   "note": "refunds reduce value on the graph edge; no canonical refund event exists"
+  },
+  "payment_method_updated": {
+   "canonical": null,
+   "class": "ENRICH_ONLY",
+   "note": "reduces dunning risk, produces no outcome"
+  }
+ },
+ "counts": {
+  "customers": 393,
+  "raw_events": 2773,
+  "raw_event_types": {
+   "cancel_flow_saved": 18,
+   "cancel_intent_started": 50,
+   "cancellation_confirmed": 57,
+   "charge_declined": 198,
+   "charge_succeeded": 511,
+   "continuity_kept": 542,
+   "dunning_retry_failed": 76,
+   "dunning_retry_succeeded": 76,
+   "enrollment_activated": 393,
+   "next_offer_accepted": 18,
+   "payment_method_updated": 54,
+   "pre_rebill_notice_sent": 704,
+   "refund_issued": 30,
+   "reorder_placed": 41,
+   "winback_reactivated": 5
+  },
+  "canonical_events_emitted": 2577,
+  "canonical_events_by_outcome": {
+   "activation_completed": 393,
+   "cancel_requested": 50,
+   "cancel_saved": 18,
+   "dunning_recovered": 76,
+   "next_offer_accepted": 18,
+   "reactivated": 5,
+   "renewal_due": 704,
+   "renewal_failed": 198,
+   "renewal_succeeded": 1017,
+   "reorder": 41,
+   "subscription_cancelled": 57
+  },
+  "skipped_enrich_only": {
+   "dunning_retry_failed": 76,
+   "payment_method_updated": 54,
+   "refund_issued": 30
+  },
+  "skipped_derived_precondition_unmet": {
+   "continuity_kept": 36
+  },
+  "unmapped": {}
+ },
+ "graph": {
+  "valid": true,
+  "nodes": 261,
+  "edges": 373,
+  "edge_kinds": {
+   "progressed_to": 209,
+   "contributed": 159,
+   "reactivated_from": 5
+  },
+  "loops_allowed": [
+   "reactivated_from"
+  ],
+  "acyclic_projection": "ok",
+  "tenant_isolated": true,
+  "person_level_attributes": 0
+ },
+ "cohort_ltv": {
+  "totals": {
+   "customers": 393,
+   "cohorts": 26,
+   "revenue_realized_usd": 51678.0,
+   "mean_projected_ltv_12mo_usd": 360.72
+  },
+  "site_priors": {
+   "cycle2_rate": 0.659,
+   "cycle3_rate": 0.7942
+  },
+  "feed_rows": 26,
+  "quality_labels": {
+   "churn_prone": 1,
+   "marginal": 1,
+   "premium": 6,
+   "solid": 2,
+   "unranked": 16
+  }
+ },
+ "events_digest_sha256": "ee5a2a23a0be624c65c7a55ede0289ca0c0689fb9b2e7bfc71787701e5b6f13c",
+ "events_file": "journeyos/fulljourney/proofs/oN8-outcome-events.jsonl",
+ "samples": [
+  {
+   "schema_version": "1.0",
+   "outcome_id": "2000bc5f-5750-5a27-b36f-e1575d5e4378",
+   "site_id": "restore",
+   "outcome": "activation_completed",
+   "subject_key": "ce33409d58c2a9c8d95a189966d5b45a76c5551ed4540529afc57bb9a4eef4f5",
+   "subject_type": "contact_hash",
+   "occurred_at": "2026-07-09T08:00:00Z",
+   "source": "fulljourney",
+   "postback_eligible": false,
+   "evidence_ref": "fulljourney:ca652b1b1aa6e59ba8e7f4757177a4bfa8d63ec3",
+   "value": 99.0,
+   "currency": "USD",
+   "plan_code": "PROG-A",
+   "attribution": {
+    "conversion": "pub_health_digest__inarticle__mobile",
+    "campaign": "restore_national_v1",
+    "publisher": "pub_health_digest",
+    "offer": "GLP1-12MO"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "outcome_id": "46e23b31-77af-5e21-9680-6a7cf4f67310",
+   "site_id": "restore",
+   "outcome": "renewal_due",
+   "subject_key": "ce33409d58c2a9c8d95a189966d5b45a76c5551ed4540529afc57bb9a4eef4f5",
+   "subject_type": "contact_hash",
+   "occurred_at": "2026-07-15T08:00:00Z",
+   "source": "fulljourney",
+   "postback_eligible": false,
+   "evidence_ref": "fulljourney:45cc38e2cc377bb0d46337f29f73f4fc9191d657",
+   "value": 0.0,
+   "currency": "USD",
+   "cycle_number": 2,
+   "plan_code": "PROG-A",
+   "attribution": {
+    "conversion": "pub_health_digest__inarticle__mobile",
+    "campaign": "restore_national_v1",
+    "publisher": "pub_health_digest",
+    "offer": "GLP1-12MO"
+   }
+  },
+  {
+   "schema_version": "1.0",
+   "outcome_id": "9c2de611-b02b-5421-b008-d6632e09b6fb",
+   "site_id": "restore",
+   "outcome": "renewal_succeeded",
+   "subject_key": "19e1c10ffc2125ed69ad2772725cba2f0b01e2d87371b94522acbbaa9d346b96",
+   "subject_type": "contact_hash",
+   "occurred_at": "2026-08-17T17:00:00Z",
+   "source": "fulljourney",
+   "postback_eligible": false,
+   "evidence_ref": "fulljourney:8c5e649f49b36d5597697cc4aaa2f6c114e24259",
+   "value": 99.0,
+   "currency": "USD",
+   "cycle_number": 3,
+   "plan_code": "PROG-A",
+   "attribution": {
+    "conversion": "pub_weight_digest_es__native__mobile",
+    "campaign": "restore_national_v1",
+    "publisher": "pub_weight_digest_es",
+    "offer": "GLP1-12MO"
+   }
+  }
+ ],
+ "policy": {
+  "subject_key": "sha256 of the FullJourney customer ref \u2014 64-hex, no raw identifiers",
+  "postback_eligible": "false on every event (DARK)",
+  "graph_granularity": "acquisition cohort, never a person",
+  "raw_pii_present": false
+ }
+}
